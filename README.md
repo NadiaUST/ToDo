@@ -1,4 +1,5 @@
-📝 ToDo App — Project Description
+# 📝 ToDo App  
+### Simple task manager built with Vanilla JavaScript
 
 📌 Overview
 
